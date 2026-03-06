@@ -1,0 +1,12 @@
+#!/usr/bin/make -f
+%:
+	dh $@
+
+override_dh_auto_build:
+	$(MAKE) -C /workspace/sources/elbe-demo-app-hello
+
+override_dh_auto_install:
+	$(MAKE) -C /workspace/sources/elbe-demo-app-hello install DESTDIR=$(CURDIR)/debian/elbe-demo-pkg-hello
+
+override_dh_auto_clean:
+	$(MAKE) -C /workspace/sources/elbe-demo-app-hello clean || true

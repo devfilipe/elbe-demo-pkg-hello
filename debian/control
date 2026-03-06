@@ -1,0 +1,12 @@
+Source: elbe-demo-pkg-hello
+Section: misc
+Priority: optional
+Maintainer: ELBE Demo <elbe-demo@local>
+Build-Depends: debhelper-compat (= 13), gcc, make
+Standards-Version: 4.6.0
+
+Package: elbe-demo-pkg-hello
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: elbe-demo-pkg-hello
+ Auto-generated Debian package for elbe-demo-app-hello.

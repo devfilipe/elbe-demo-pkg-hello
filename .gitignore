@@ -1,0 +1,10 @@
+# Build artifacts produced by dpkg-buildpackage
+dist/
+
+# debhelper intermediate state
+debian/.debhelper/
+debian/files
+debian/*.substvars
+debian/*.debhelper.log
+debian/elbe-demo-pkg-hello/
+debian/elbe-demo-pkg-hello-dbgsym/
